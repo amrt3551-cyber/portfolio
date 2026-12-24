@@ -1,0 +1,13 @@
+node_modules/
+.vercel/
+.wrangler/
+dist/
+build/
+.env
+.env.*
+.dev.vars
+*.log
+ADMIN-LOGIN.txt
+*PRIVATE-ADMIN*.txt
+*.sqlite
+*.db
